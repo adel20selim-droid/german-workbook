@@ -1,6 +1,6 @@
 // Service Worker خاص بكتاب تدريبات ألماني — نطاقه /german-workbook/ بس
 const CACHE = "german-workbook-v3.2";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./bear-icon.svg", "./bear-192.png", "./bear-512.png"];
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./bear-icon.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
