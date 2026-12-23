@@ -1,0 +1,21 @@
+{
+ "name": "كتاب تدريبات ألماني",
+ "short_name": "ألماني",
+ "lang": "ar",
+ "dir": "rtl",
+ "description": "دروس واختبارات وتدريبات ألماني لجودي وكارما",
+ "id": "/german-workbook/",
+ "start_url": "/german-workbook/",
+ "scope": "/german-workbook/",
+ "display": "standalone",
+ "background_color": "#FFF8EC",
+ "theme_color": "#FFF8EC",
+ "icons": [
+  {
+   "src": "bear-icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
